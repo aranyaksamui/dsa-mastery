@@ -1,5 +1,6 @@
 /*
     LeetCode: 103. Binary Tree Zigzag Level Order Traversal
+    BFS pattern: Keep track of the current nodes at each level
 */
 
 
