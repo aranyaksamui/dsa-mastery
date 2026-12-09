@@ -1,7 +1,7 @@
 /*
     LeetCode: 113. Path Sum II
 
-    The "Choose – Explore – Unchoose" Pattern
+    Pattern: The "Choose – Explore – Unchoose" Pattern
 
     Every standard backtracking function follows three distinct phases within a single stack frame:
     1. Choose (Make a move): Add the current element or state to your running path (currSumPath.push_back(node->val)).
